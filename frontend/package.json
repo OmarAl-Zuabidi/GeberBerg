@@ -1,0 +1,9 @@
+{
+  "name": "geberberg-frontend",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-build ES-module front end. Tests use the built-in node:test runner (Node >= 20).",
+  "scripts": { "test": "node --test tests/core.test.mjs" },
+  "license": "MIT"
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geberberg"
+version = "1.1.0"
+description = "Interactive tool for teaching foundational university mathematics (logic, sets, linear algebra, abstract algebra)"
+readme = "../README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "GeberBerg contributors", email = "OmarAl-Zuabidi@proton.me" }]
+keywords = ["mathematics education", "linear algebra", "logic", "group theory", "interactive"]
+dependencies = ["flask>=3.0", "numpy>=1.26"]
+
+[project.optional-dependencies]
+advanced = ["z3-solver>=4.12", "sympy>=1.12"]
+test = ["pytest>=8"]
+deploy = ["gunicorn>=21"]
+
+[project.scripts]
+geberberg = "geberberg.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["geberberg*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

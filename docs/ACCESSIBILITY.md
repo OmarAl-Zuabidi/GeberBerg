@@ -1,0 +1,6 @@
+# Accessibility
+**Automated audit** (`python tests_e2e/a11y_audit.py`, run in the light and dark colour schemes over every view and tab): checks that every visible form control has an accessible name, buttons have names, canvases have `role="img"` + label, no duplicate ids, `lang` is set, and text/background contrast meets WCAG 2.x AA (4.5:1, or 3:1 for large text). Current result: **0 issues**. The audit skips KaTeX output and canvas pixels.
+
+**Design measures:** full keyboard operation (grids and tables are buttons; the Venn canvas has an equivalent row of region buttons); `aria-live` regions for results; colour is never the only carrier of meaning (✓/✗ and text accompany colours); `prefers-reduced-motion` disables animation and auto-rotation; RTL/LTR switching with `dir` and logical CSS properties; responsive layout verified at 390 px without horizontal page scroll; skip link.
+
+**Not covered (do before a formal accessibility claim):** manual testing with NVDA/JAWS/VoiceOver (math read-out via KaTeX's MathML), user testing with disabled learners, WCAG 2.2 conformance review of the 2D/3D canvases (their numeric results are exposed as text, the drawings themselves are not described).

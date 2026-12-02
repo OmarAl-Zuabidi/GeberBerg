@@ -1,0 +1,17 @@
+{
+  "_comment": "Conformance vectors shared by the Python and JavaScript test suites. Each case: formula, variables (sorted), and the result column in row order (all-true row first).",
+  "cases": [
+    {"formula": "p and q", "vars": ["p", "q"], "result": [true, false, false, false], "class": "contingency"},
+    {"formula": "p or not p", "vars": ["p"], "result": [true, true], "class": "tautology"},
+    {"formula": "p and not p", "vars": ["p"], "result": [false, false], "class": "contradiction"},
+    {"formula": "p -> q", "vars": ["p", "q"], "result": [true, false, true, true], "class": "contingency"},
+    {"formula": "p → q ∧ r", "vars": ["p", "q", "r"], "result": [true, false, false, false, true, true, true, true], "class": "contingency"},
+    {"formula": "p <-> q", "vars": ["p", "q"], "result": [true, false, false, true], "class": "contingency"},
+    {"formula": "p xor q", "vars": ["p", "q"], "result": [false, true, true, false], "class": "contingency"},
+    {"formula": "¬(p ∧ q) ↔ (¬p ∨ ¬q)", "vars": ["p", "q"], "result": [true, true, true, true], "class": "tautology"},
+    {"formula": "p -> q -> r", "vars": ["p", "q", "r"], "result": [true, false, true, true, true, true, true, true], "class": "contingency"},
+    {"formula": "(p -> q) and (q -> r) -> (p -> r)", "vars": ["p", "q", "r"], "result": [true, true, true, true, true, true, true, true], "class": "tautology"},
+    {"formula": "p' or q", "vars": ["p", "q"], "result": [true, false, true, true], "class": "contingency"},
+    {"formula": "1 and p", "vars": ["p"], "result": [true, false], "class": "contingency"}
+  ]
+}
