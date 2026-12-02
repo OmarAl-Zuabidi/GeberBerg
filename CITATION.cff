@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "GeberBerg: an interactive tool for teaching foundational mathematics"
+version: 1.1.0
+date-released: 2026-11-05
+license: MIT
+authors:
+  - name: "Omar Ahmed Mohammed Al-Zuabidi"
+repository-code: "https://github.com/OmarAl-Zuabidi/GeberBerg.git"   
+keywords: [mathematics education, linear algebra, logic, group theory]
